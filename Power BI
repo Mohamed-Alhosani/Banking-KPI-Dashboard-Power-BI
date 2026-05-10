@@ -1,0 +1,37 @@
+Overview
+This project presents an interactive Power BI dashboard designed to track and visualize key performance indicators (KPIs) for banking branch operations. The dashboard is inspired by my experience as a Bedaya Trainee at First Abu Dhabi Bank (FAB), where monitoring financial performance and operational metrics is central to decision-making.
+
+Business Problem
+Branch managers and senior analysts in banking environments often work with data spread across multiple Excel files and systems. The goal of this project is to consolidate that data into a single, clear, interactive dashboard that allows stakeholders to monitor performance at a glance and drill down into specific branches or time periods when needed.
+
+Key Features
+
+Monthly and year-over-year (YoY) revenue variance tracking
+Branch-level KPI comparison across regions
+Drill-through pages for detailed branch performance analysis
+Dynamic filters by date, region, and product category
+Clean, professional layout optimized for executive reporting
+
+
+Tools Used
+ToolPurposePower BI DesktopDashboard design and DAX calculationsMicrosoft ExcelRaw data preparation and modelingDAX (Data Analysis Expressions)Custom KPI measures and calculated columns
+
+Key Metrics Tracked
+
+Total Revenue vs. Target
+Customer Acquisition Rate
+Loan Disbursement Volume
+Branch Efficiency Score
+Month-over-Month (MoM) Growth
+
+
+Skills Demonstrated
+
+Data modeling and relationship building in Power BI
+Writing DAX measures for dynamic calculations
+Dashboard design principles for financial reporting
+Translating business requirements into visual analytics
+
+
+About the Author
+Mohamed Alhosani — BSc Computational Systems (Data Science and AI), Zayed University. Bedaya Trainee at First Abu Dhabi Bank.
