@@ -1,0 +1,1 @@
+This project presents an interactive Power BI dashboard designed to track and visualize key performance indicators (KPIs) for banking branch operations. The dashboard is inspired by my experience as a Bedaya Trainee at First Abu Dhabi Bank (FAB), where monitoring financial performance and operational metrics is central to decision-making.
